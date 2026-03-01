@@ -55,6 +55,10 @@ led_strip_clear(led_strip);     // turn all off
 
 The current blink delay is hardcoded to `vTaskDelay(pdMS_TO_TICKS(100))` (100 ms) in `app_main`, not using `CONFIG_BLINK_PERIOD`. The Kconfig `BLINK_PERIOD` option exists but is not yet wired up.
 
+
+
+
+
 ## Development Container
 
 A `.devcontainer/` setup is provided for VS Code with the ESP-IDF extension and QEMU support. The container runs `--privileged` to allow serial port access.
